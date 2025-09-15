@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAQQ TECH REPAIRS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      margin: 40px auto;
+      max-width: 500px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    select, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #0073e6;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #005bb5;
+    }
+    .result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+    .contact {
+      margin-top: 30px;
+      padding: 15px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .contact a {
+      display: block;
+      margin: 8px 0;
+      padding: 12px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      color: #fff;
+    }
+    .whatsapp {
+      background: #25D366;
+    }
+    .email {
+      background: #0073e6;
+    }
+  </style>
+</head>
+<body>
+
+  <header>HAQQ TECH REPAIRS</header>
+
+  <div class="container">
+    <h2>Check Your iPhone Repair Price</h2>
+    <select id="iphoneModel">
+      <option value="">-- Select iPhone Model --</option>
+      <option value="iPhone 5">iPhone 5</option>
+      <option value="iPhone 5s">iPhone 5s</option>
+      <option value="iPhone 6">iPhone 6</option>
+      <option value="iPhone 6s">iPhone 6s</option>
+      <option value="iPhone 7">iPhone 7</option>
+      <option value="iPhone 7 Plus">iPhone 7 Plus</option>
+      <option value="iPhone 8">iPhone 8</option>
+      <option value="iPhone 8 Plus">iPhone 8 Plus</option>
+      <option value="iPhone X">iPhone X</option>
+      <option value="iPhone XR">iPhone XR</option>
+      <option value="iPhone XS Max">iPhone XS Max</option>
+      <option value="iPhone 11">iPhone 11</option>
+      <option value="iPhone 12">iPhone 12</option>
+      <option value="iPhone 12 Pro Max">iPhone 12 Pro Max</option>
+      <option value="iPhone 13 Pro Max">iPhone 13 Pro Max</option>
+      <option value="iPhone 14">iPhone 14</option>
+      <option value="iPhone 15 Pro Max">iPhone 15 Pro Max</option>
+      <option value="iPhone 16 Pro Max">iPhone 16 Pro Max</option>
+      <option value="iPhone SE 1">iPhone SE (1st Gen)</option>
+      <option value="iPhone SE 2">iPhone SE (2nd Gen)</option>
+      <option value="iPhone SE 3">iPhone SE (3rd Gen)</option>
+      <option value="iPhone SE 4">iPhone SE (4th Gen)</option>
+    </select>
+    <button onclick="showPrice()">Check Price</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <div class="container contact">
+    <h3>Contact Us</h3>
+    <a class="whatsapp" href="https://wa.me/233257656359" target="_blank">💬 Chat with us on WhatsApp</a>
+    <a class="email" href="mailto:issakahaqq529@gmail.com">📧 Email: issakahaqq529@gmail.com</a>
+    <a class="email" href="mailto:isskakhaqq62@gmail.com">📧 Email: isskakhaqq62@gmail.com</a>
+  </div>
+
+  <script>
+    function showPrice() {
+      const model = document.getElementById("iphoneModel").value;
+      let price = "";
+
+      if(["iPhone 5","iPhone 5s","iPhone 6"].includes(model)) price = "GHS 150";
+      else if(["iPhone 6s","iPhone 7","iPhone 7 Plus","iPhone 8","iPhone 8 Plus"].includes(model)) price = "GHS 300";
+      else if(["iPhone X","iPhone XR"].includes(model)) price = "GHS 350";
+      else if(["iPhone XS Max"].includes(model)) price = "GHS 400";
+      else if(["iPhone 11","iPhone 12","iPhone 12 Pro Max","iPhone 13 Pro Max"].includes(model)) price = "GHS 500";
+      else if(["iPhone 14","iPhone 15 Pro Max","iPhone 16 Pro Max"].includes(model)) price = "GHS 700";
+      else if(model === "iPhone SE 1") price = "GHS 200";
+      else if(model === "iPhone SE 2") price = "GHS 300";
+      else if(model === "iPhone SE 3") price = "GHS 350";
+      else if(model === "iPhone SE 4") price = "GHS 1000";
+      else price = "Please select a valid model.";
+
+      document.getElementById("result").innerText = model ? `Repair Price for ${model}: ${price}` : "Please select an iPhone model.";
+    }
+  </script>
+
+</body>
+</html>
